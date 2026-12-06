@@ -82,7 +82,7 @@ jobs:
         with:
           path: .tools
           key: tools-${{ runner.os }}-${{ hashFiles('scripts/tools.sh', 'rust-toolchain.toml') }}
-      - uses: taiki-e/install-action@1919c4a95903d2c33e4a221102edca87309fc14b # v2.89.0
+      - uses: taiki-e/install-action@fe3acb53a98b62c772db35de75ce0e4595e7ca8c # v2.90.8
         if: steps.changed.outputs.tier == 'pr'
         with:
           tool: cargo-deny@0.20.2
